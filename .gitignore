@@ -1,0 +1,86 @@
+## Visual Studio 2022 C++ 프로젝트용
+
+# 빌드 결과물
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 캐시/옵션 파일
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 빌드 결과
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.exp
+*.pdb
+*.ilk
+*.map
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.unsuccessfulbuild
+
+# 컴파일러 생성 파일
+*.obj
+*.o
+*.lo
+*.slo
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# IntelliSense 파일
+*.ipch
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio Trace Files
+*.e2e
+
+# 사용자별 설정 파일
+*.user
+*.suo
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+# ReSharper (Visual Studio 플러그인)
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Windows 임시 파일
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
